@@ -1,4 +1,6 @@
 > **Code review sandbox.** This repository holds snapshots of [Vite](https://github.com/vitejs/vite), the open-source frontend build tool by VoidZero Inc. and Vite contributors, used under its MIT licence (see LICENSE). It is not affiliated with or endorsed by the Vite project. Please report issues and send contributions upstream, not here.
+>
+> Results and answer key of the code review test: [RESULTS.md](RESULTS.md). Mistakes in the test: https://github.com/rajeshdavidbabu/ledgerlite-demo/issues
 
 <p align="center">
   <a href="https://vitejs.dev" target="_blank" rel="noopener noreferrer">
